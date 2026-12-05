@@ -1,10 +1,10 @@
-
 #include <iostream>
 #include <string>
 #include <limits>
 #include "Graph.h"
 #include "CircularQueue.h"
 #include "MaxHeap.h"
+#include "WebServer.h"
 using namespace std;
 
 int getNumber(string message)
@@ -74,6 +74,7 @@ int main()
         cout << "12. Manually Update Congestion\n";
         cout << "13. Display Road Congestion\n";
         cout << "14. Exit\n";
+        cout << "15. Open Web Interface\n";
 
         choice = getNumber("\nEnter choice: ");
 
@@ -229,8 +230,11 @@ int main()
         else if (choice == 14)
             cout << "Exiting TrafficMind...\n";
 
+        else if (choice == 15)
+            runWebServer();
+
         else
-            cout << "Invalid choice! Choose 1-14.\n";
+            cout << "Invalid choice! Choose 1-15.\n";
 
     } while (choice != 14);
 

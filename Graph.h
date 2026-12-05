@@ -9,6 +9,7 @@ using namespace std;
 
 class Graph
 {
+    friend struct WebBridge; 
 private:
     static const int SIZE = 6;
 

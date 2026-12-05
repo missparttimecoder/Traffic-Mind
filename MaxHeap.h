@@ -8,6 +8,7 @@ using namespace std;
 
 class MaxHeap
 {
+    friend struct WebBridge; 
 private:
     static const int SIZE = 10;
 
